@@ -1,0 +1,134 @@
+2026-02-28T05:50:49.345Z [gateway] feishu_doc: Registered feishu_doc, feishu_app_scopes
+2026-02-28T05:50:49.358Z [gateway] feishu_wiki: Registered feishu_wiki tool
+2026-02-28T05:50:49.363Z [gateway] feishu_drive: Registered feishu_drive tool
+2026-02-28T05:50:49.367Z [gateway] feishu_perm: perm tool disabled in config (default: false)
+2026-02-28T05:50:49.372Z [gateway] feishu_bitable: Registered bitable tools
+2026-02-28T05:50:49.401Z [gateway] [plugins] memory slot plugin not found or not marked as memory: memory-core
+2026-02-28T05:50:49.405Z [gateway] [plugins] loaded without install/load-path provenance; treat as untracked local code and pin trust via plugins.allow or install records (plugin=wecom-app, source=C:\Users\18757\.openclaw\extensions\wecom-app\dist\index.js)
+2026-02-28T05:50:49.434Z [canvas] host mounted at http://127.0.0.1:18790/__openclaw__/canvas/ (root C:\Users\18757\.openclaw\canvas)
+2026-02-28T13:50:49.518+08:00 bonjour: starting (hostname=openclaw, instance="V_ZJBYFANGXM1Z (OpenClaw)", gatewayPort=18790, minimal=true)
+2026-02-28T05:50:49.636Z [heartbeat] started
+2026-02-28T05:50:49.640Z [health-monitor] started (interval: 300s, grace: 60s)
+2026-02-28T05:50:49.653Z [gateway] agent model: minimax-portal/MiniMax-M2.5
+2026-02-28T05:50:49.656Z [gateway] listening on ws://127.0.0.1:18790, ws://[::1]:18790 (PID 39124)
+2026-02-28T05:50:49.660Z [gateway] log file: C:\Users\18757\AppData\Local\Temp\openclaw\openclaw-2026-02-28.log
+2026-02-28T13:50:49.671+08:00 [info]: [ 'client ready' ]
+2026-02-28T05:50:49.776Z [browser/server] Browser control listening on http://127.0.0.1:18792/ (auth=token)
+2026-02-28T05:50:49.794Z [feishu] starting feishu[default] (mode: websocket)
+2026-02-28T05:50:49.837Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:50:49.843Z [wecom-app] [default] auto-restart attempt 1/10 in 5s
+2026-02-28T05:50:49.856Z [delivery-recovery] Found 2 pending delivery entries — starting recovery
+2026-02-28T05:50:49.862Z [delivery-recovery] Delivery recovery complete: 0 recovered, 0 failed, 0 skipped (max retries)
+2026-02-28T05:50:50.532Z [feishu] feishu[default]: bot open_id resolved: ou_cfd3f5f18bc468e52758c643aad57d8e
+2026-02-28T13:50:50.539+08:00 [info]: [ 'event-dispatch is ready' ]
+2026-02-28T05:50:50.542Z [feishu] feishu[default]: starting WebSocket connection...
+2026-02-28T13:50:50.545+08:00 [info]: [
+  '[ws]',
+  'receive events or callbacks through persistent connection only available in self-build & Feishu app, Configured in:\n' +
+    '        Developer Console(开发者后台) \n' +
+    '          ->\n' +
+    '        Events and Callbacks(事件与回调)\n' +
+    '          -> \n' +
+    '        Mode of event/callback subscription(订阅方式)\n' +
+    '          -> \n' +
+    '        Receive events/callbacks through persistent connection(使用 长连接 接收事件/回调)'
+]
+2026-02-28T05:50:50.548Z [feishu] feishu[default]: WebSocket client started
+2026-02-28T13:50:51.047+08:00 [info]: [ '[ws]', 'ws client ready' ]
+2026-02-28T05:50:55.056Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:50:55.059Z [wecom-app] [default] auto-restart attempt 2/10 in 10s
+2026-02-28T05:51:05.652Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:51:05.661Z [wecom-app] [default] auto-restart attempt 3/10 in 21s
+2026-02-28T05:51:26.496Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:51:26.502Z [wecom-app] [default] auto-restart attempt 4/10 in 41s
+2026-02-28T05:51:38.631Z [ws] ← open remoteAddr=127.0.0.1 conn=a718bc78…af40
+2026-02-28T05:51:38.827Z [ws] ← connect client=cli version=dev mode=cli clientId=cli platform=win32 auth=token
+2026-02-28T05:51:38.831Z [ws] → hello-ok methods=91 events=19 presence=1 stateVersion=1
+2026-02-28T05:51:38.849Z [ws] ⇄ res ✓ health 2ms cached=true id=05ccea00…7bfc
+2026-02-28T05:51:38.858Z [ws] → close code=1005 durationMs=234 handshake=connected lastFrameType=req lastFrameMethod=health lastFrameId=05ccea00-0972-41bd-b55f-76f4abca7bfc
+2026-02-28T05:51:47.613Z [wecom-app] [wecom-app] inbound xml parsed: hasEncrypt=true, msg_signature=yes
+2026-02-28T05:51:47.618Z [wecom-app] [wecom-app] inbound msg parsed: msgtype=voice MediaId=yes PicUrl=no
+2026-02-28T13:51:47.622+08:00 [routing] resolveAgentRoute: channel=wecom-app accountId=default peer=direct:FangXueMing guildId=none teamId=none bindings=0
+2026-02-28T05:51:54.363Z [skills] Sanitized skill command name "feishu-doc" to "/feishu_doc".
+2026-02-28T05:51:54.387Z [skills] Sanitized skill command name "feishu-drive" to "/feishu_drive".
+2026-02-28T05:51:54.389Z [skills] Sanitized skill command name "feishu-perm" to "/feishu_perm".
+2026-02-28T05:51:54.391Z [skills] Sanitized skill command name "feishu-wiki" to "/feishu_wiki".
+2026-02-28T05:51:54.393Z [skills] Sanitized skill command name "coding-agent" to "/coding_agent".
+2026-02-28T05:51:54.396Z [skills] Sanitized skill command name "openai-whisper" to "/openai_whisper".
+2026-02-28T05:51:54.399Z [skills] Sanitized skill command name "session-logs" to "/session_logs".
+2026-02-28T05:51:54.405Z [skills] Sanitized skill command name "skill-creator" to "/skill_creator".
+2026-02-28T05:51:54.407Z [skills] Sanitized skill command name "video-frames" to "/video_frames".
+2026-02-28T05:51:54.410Z [skills] Sanitized skill command name "Agent Browser" to "/agent_browser".
+2026-02-28T05:51:54.412Z [skills] Sanitized skill command name "brave-api-search" to "/brave_api_search".
+2026-02-28T05:51:54.414Z [skills] Sanitized skill command name "cron-mastery" to "/cron_mastery".
+2026-02-28T05:51:54.416Z [skills] Sanitized skill command name "Heartbeat" to "/heartbeat".
+2026-02-28T05:51:54.418Z [skills] Sanitized skill command name "wechat-mp-cn" to "/wechat_mp_cn".
+2026-02-28T05:51:54.420Z [skills] Sanitized skill command name "wechat-mp-publisher" to "/wechat_mp_publisher".
+2026-02-28T05:51:54.628Z [diagnostic] lane enqueue: lane=session:agent:main:wecom-app:direct:fangxueming queueSize=1
+2026-02-28T05:51:54.630Z [diagnostic] lane dequeue: lane=session:agent:main:wecom-app:direct:fangxueming waitMs=5 queueSize=0
+2026-02-28T05:51:54.670Z [diagnostic] lane enqueue: lane=main queueSize=1
+2026-02-28T05:51:54.673Z [diagnostic] lane dequeue: lane=main waitMs=4 queueSize=0
+2026-02-28T05:51:54.707Z [agent/embedded] embedded run start: runId=58d6dff0-2107-4b4c-a74e-961b71132665 sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f provider=minimax-portal model=MiniMax-M2.5 thinking=low messageChannel=wecom-app
+2026-02-28T05:51:55.066Z [diagnostic] session state: sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f sessionKey=agent:main:wecom-app:direct:fangxueming prev=idle new=processing reason="run_started" queueDepth=0
+2026-02-28T05:51:55.084Z [diagnostic] run registered: sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f totalActive=1
+2026-02-28T05:51:55.088Z [agent/embedded] embedded run prompt start: runId=58d6dff0-2107-4b4c-a74e-961b71132665 sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f
+2026-02-28T05:51:55.096Z [agent/embedded] [context-diag] pre-prompt: sessionKey=agent:main:wecom-app:direct:fangxueming messages=138 roleCounts=assistant:70,toolResult:49,user:19 historyTextChars=49282 maxMessageTextChars=4324 historyImageBlocks=0 systemPromptChars=22196 promptChars=127 promptImages=0 historyImageMessages=0 provider=minimax-portal/MiniMax-M2.5 sessionFile=C:\Users\18757\.openclaw\agents\main\sessions\169c3092-8956-4c3d-81d9-45f0df74ab4f.jsonl
+2026-02-28T05:51:55.118Z [agent/embedded] embedded run agent start: runId=58d6dff0-2107-4b4c-a74e-961b71132665
+2026-02-28T05:52:03.957Z [agent/embedded] embedded run tool start: runId=58d6dff0-2107-4b4c-a74e-961b71132665 tool=web_search toolCallId=call_function_kr1wpfd3yq54_1
+2026-02-28T05:52:05.110Z [agent/embedded] embedded run tool end: runId=58d6dff0-2107-4b4c-a74e-961b71132665 tool=web_search toolCallId=call_function_kr1wpfd3yq54_1
+2026-02-28T05:52:07.338Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:52:07.349Z [wecom-app] [default] auto-restart attempt 5/10 in 83s
+2026-02-28T05:52:09.735Z [ws] ← open remoteAddr=127.0.0.1 conn=92ec3acd…47fc
+2026-02-28T05:52:09.912Z [ws] ← connect client=cli version=dev mode=cli clientId=cli platform=win32 auth=token
+2026-02-28T05:52:09.916Z [ws] → hello-ok methods=91 events=19 presence=1 stateVersion=1
+2026-02-28T05:52:09.928Z [ws] ⇄ res ✗ logs.tail 1ms errorCode=INVALID_REQUEST errorMessage=invalid logs.tail params: at /maxBytes: must be <= 1000000 id=9742cff5…6996
+2026-02-28T05:52:10.041Z [ws] → close code=1005 durationMs=305 handshake=connected lastFrameType=req lastFrameMethod=logs.tail lastFrameId=9742cff5-5f48-4e7f-85d1-933ade476996
+2026-02-28T05:52:24.793Z [agent/embedded] embedded run tool start: runId=58d6dff0-2107-4b4c-a74e-961b71132665 tool=message toolCallId=call_function_sa5cs259g4le_1
+2026-02-28T05:52:24.823Z [agent/embedded] Tracking pending messaging text: tool=message len=287
+2026-02-28T05:52:25.455Z [agent/embedded] Committed messaging text: tool=message len=287
+2026-02-28T05:52:25.467Z [agent/embedded] embedded run tool end: runId=58d6dff0-2107-4b4c-a74e-961b71132665 tool=message toolCallId=call_function_sa5cs259g4le_1
+2026-02-28T05:52:29.667Z [ws] ← open remoteAddr=127.0.0.1 conn=c32334d4…3391
+2026-02-28T05:52:29.874Z [ws] ← connect client=cli version=dev mode=cli clientId=cli platform=win32 auth=token
+2026-02-28T05:52:29.885Z [ws] → hello-ok methods=91 events=19 presence=1 stateVersion=1
+2026-02-28T05:52:29.896Z [ws] ⇄ res ✓ health 1ms cached=true id=541ec38d…543a
+2026-02-28T05:52:29.907Z [ws] → close code=1005 durationMs=240 handshake=connected lastFrameType=req lastFrameMethod=health lastFrameId=541ec38d-aee4-4e77-aab3-a4268a86543a
+2026-02-28T05:52:29.919Z [agent/embedded] embedded run agent end: runId=58d6dff0-2107-4b4c-a74e-961b71132665 isError=false
+2026-02-28T05:52:29.924Z [agent/embedded] embedded run prompt end: runId=58d6dff0-2107-4b4c-a74e-961b71132665 sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f durationMs=34837
+2026-02-28T05:52:29.931Z [diagnostic] session state: sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f sessionKey=agent:main:wecom-app:direct:fangxueming prev=processing new=idle reason="run_completed" queueDepth=0
+2026-02-28T05:52:29.933Z [diagnostic] run cleared: sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f totalActive=0
+2026-02-28T05:52:29.940Z [agent/embedded] embedded run done: runId=58d6dff0-2107-4b4c-a74e-961b71132665 sessionId=169c3092-8956-4c3d-81d9-45f0df74ab4f durationMs=35262 aborted=false
+2026-02-28T05:52:29.955Z [diagnostic] lane task done: lane=main durationMs=35278 active=0 queued=0
+2026-02-28T05:52:29.960Z [diagnostic] lane task done: lane=session:agent:main:wecom-app:direct:fangxueming durationMs=35292 active=0 queued=0
+2026-02-28T05:52:30.309Z [wecom-app] 主动发送完成: streamId=e23c3ef1d713e798f713a640697fbfac, 共 1 段
+2026-02-28T05:52:48.146Z [ws] ← open remoteAddr=127.0.0.1 conn=5da4d3a4…9dc9
+2026-02-28T05:52:48.305Z [ws] ← connect client=cli version=dev mode=cli clientId=cli platform=win32 auth=token
+2026-02-28T05:52:48.308Z [ws] → hello-ok methods=91 events=19 presence=1 stateVersion=1
+2026-02-28T05:52:48.327Z [ws] ⇄ res ✓ logs.tail 7ms id=53c1a0d5…5fc4
+2026-02-28T05:52:48.333Z [ws] → close code=1005 durationMs=189 handshake=connected lastFrameType=req lastFrameMethod=logs.tail lastFrameId=53c1a0d5-1a3d-4d44-befb-589c7c465fc4
+2026-02-28T05:53:30.393Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:53:30.403Z [wecom-app] [default] auto-restart attempt 6/10 in 172s
+2026-02-28T05:55:01.884Z [ws] ← open remoteAddr=127.0.0.1 conn=6405916a…6d4f
+2026-02-28T05:55:02.079Z [ws] ← connect client=cli version=dev mode=cli clientId=cli platform=win32 auth=token
+2026-02-28T05:55:02.083Z [ws] → hello-ok methods=91 events=19 presence=1 stateVersion=1
+2026-02-28T05:55:02.090Z [ws] ⇄ res ✓ health 0ms cached=true id=18b8be38…189b
+2026-02-28T05:55:02.101Z [ws] → close code=1005 durationMs=218 handshake=connected lastFrameType=req lastFrameMethod=health lastFrameId=18b8be38-5c4f-4931-b3e6-c69613e3189b
+2026-02-28T05:55:13.874Z [ws] ← open remoteAddr=127.0.0.1 conn=c88da73d…bee6
+2026-02-28T05:55:14.079Z [ws] ← connect client=gateway-client version=dev mode=backend clientId=gateway-client platform=win32 auth=token
+2026-02-28T05:55:14.084Z [ws] → hello-ok methods=91 events=19 presence=2 stateVersion=2
+2026-02-28T05:55:14.378Z [ws] → event health seq=1 clients=1 presenceVersion=2 healthVersion=12
+2026-02-28T05:55:14.404Z [ws] ⇄ res ✓ channels.status 307ms id=4eb94deb…e443
+2026-02-28T05:55:14.409Z [ws] → event presence seq=2 clients=1 dropIfSlow=true presenceVersion=3 healthVersion=12
+2026-02-28T05:55:14.412Z [ws] → close code=1005 durationMs=535 handshake=connected lastFrameType=req lastFrameMethod=channels.status lastFrameId=4eb94deb-3c61-43a1-8a7b-b51200dee443
+2026-02-28T05:55:49.745Z [health-monitor] [wecom-app:default] health-monitor: restarting (reason: stopped)
+2026-02-28T05:56:22.577Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:56:22.580Z [wecom-app] [default] auto-restart attempt 1/10 in 5s
+2026-02-28T05:56:28.029Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:56:28.039Z [wecom-app] [default] auto-restart attempt 2/10 in 10s
+2026-02-28T05:56:38.244Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:56:38.248Z [wecom-app] [default] auto-restart attempt 3/10 in 21s
+2026-02-28T05:56:59.935Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:56:59.946Z [wecom-app] [default] auto-restart attempt 4/10 in 40s
+2026-02-28T05:57:40.427Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:57:40.430Z [wecom-app] [default] auto-restart attempt 5/10 in 84s
+2026-02-28T05:59:04.269Z [wecom-app] webhook registered at /wecom-app for account default (canSendActive=true)
+2026-02-28T05:59:04.272Z [wecom-app] [default] auto-restart attempt 6/10 in 162s

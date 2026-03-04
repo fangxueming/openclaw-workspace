@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "heartbeat": {
+      "version": "1.0.0",
+      "installedAt": 1772003523286
+    },
+    "brave-api-search": {
+      "version": "2.1.1",
+      "installedAt": 1772003711240
+    },
+    "claw-shell": {
+      "version": "1.0.0",
+      "installedAt": 1772003719044
+    },
+    "cron-scheduler": {
+      "version": "1.0.0",
+      "installedAt": 1772004010533
+    },
+    "wechat-mp-cn": {
+      "version": "1.0.0",
+      "installedAt": 1772007199724
+    },
+    "wechat-mp-publisher": {
+      "version": "2.0.2",
+      "installedAt": 1772007315340
+    }
+  }
+}

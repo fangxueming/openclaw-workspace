@@ -1,0 +1,3 @@
+2026-02-28T05:50:49.394Z [gateway] [plugins] wecom-app: loaded without install/load-path provenance; treat as untracked local code and pin trust via plugins.allow or install records (C:\Users\18757\.openclaw\extensions\wecom-app\dist\index.js)
+2026-02-28T05:50:49.859Z [delivery-recovery] Recovery time budget exceeded — 2 entries deferred to next restart
+^C
